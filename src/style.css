@@ -190,6 +190,15 @@
   src: url('/fonts/cinzel-v26-latin-700.woff2') format('woff2');
 }
 
+/* 10. Changa One  */
+@font-face {
+  font-family: 'Changa One';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/changa-one-v22-latin-regular.woff2') format('woff2');
+}
+
 @layer utilities {
   .font-boda { font-family: 'Great Vibes', cursive; }
   .font-elegante { font-family: 'Playfair Display', serif; }

@@ -35,6 +35,8 @@ const obtenerTextoDefault = () => {
       return `¡Hola {{nombre}}! 👑 Celebra conmigo mis 15 años. Aquí tienes tu pase especial:`
     case 'bautizo':
       return `Acompáñanos en este día de fe y alegría, {{nombre}}. Detalles de la ceremonia aquí:`
+    case 'graduacion':
+      return `¡Hola {{nombre}}! 🎓 Me encantaría celebrar mi graduación contigo. Aquí tienes tu invitación especial:`  
     case 'infantil':
     default:
       return `¡Hola {{nombre}}! 🦄 Te invito a mi cumpleaños. Toca aquí para ver tu invitación especial:`

@@ -18,6 +18,10 @@ const PlantillaQuince03 = defineAsyncComponent(() => import('./PlantillaQuince03
 const PlantillaInfantil01 = defineAsyncComponent(() => import('./PlantillaInfantil01.vue'))
 const PlantillaInfantil02 = defineAsyncComponent(() => import('./PlantillaInfantil02.vue'))
 const PlantillaInfantil03 = defineAsyncComponent(() => import('./PlantillaInfantil03.vue'))
+const PlantillaInfantil04 = defineAsyncComponent(() => import('./PlantillaInfantil04.vue'))
+
+// --- GRADUACIÓN ---
+const PlantillaGraduacion01 = defineAsyncComponent(() => import('./PlantillaGraduacion01.vue'))
 
 const route = useRoute()
 const router = useRouter()
@@ -57,10 +61,13 @@ const datosCliente = computed(() => {
     
     const estilo = datosCliente.value.modelo 
     switch (estilo) {
+      // --- GRADUACIÓN ---
+      case 'grad-elegante': return PlantillaGraduacion01
       // --- INFANTIL ---
       case 'baby-unicornio': return PlantillaInfantil01
       case 'baby-dino': return PlantillaInfantil02
       case 'huntrix': return PlantillaInfantil03
+      case 'plimplim': return PlantillaInfantil04
       // --- 15 AÑOS ---
       case 'xv-mariposa': return PlantillaQuince01
       case 'xv-neon': return PlantillaQuince02

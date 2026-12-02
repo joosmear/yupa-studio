@@ -1,3 +1,124 @@
+// Clientes  verdaderos
+
+
+export const datosLea = {
+  id: 'mi-graduacion-lea',
+  modelo: 'grad-elegante',
+  plan: 'premium', // 'esencial' | 'gold' | 'premium'
+  esDemo: true,
+  nombre: 'Lea', // Usado por Invitacion.vue
+  titulo: 'Licenciatura en Ingeniería Comercial',
+  institucion: 'Universidad Mayor de San Andrés',
+  promocion: 'Promoción 2026',
+  fecha: '2026-12-17T17:00:00',
+  frase: 'El futuro pertenece a quienes creen en la belleza de sus sueños.',
+  fotoPortada: '/assets/graduacion-portada.webp',
+  fotoSegunda: '/assets/graduacion-toga.webp',
+  musica: '/assets/musica-graduacion.mp3',
+  linkCalendario: 'https://calendar.google.com/...',
+  ubicacion: {
+    nombreLugar: 'Salón de Eventos El Dorado',
+    direccion: 'Av. Arce #2450, La Paz',
+    linkGps: 'https://maps.google.com/...'
+  },
+  agenda: [
+    { hora: '19:00', titulo: 'Acto de Colación', descripcion: 'Entrega de diplomas y birrete' },
+    { hora: '21:00', titulo: 'Brindis de Honor', descripcion: 'Palabras de agradecimiento' },
+    { hora: '22:00', titulo: 'Cena y Fiesta', descripcion: 'Celebración junto a familia y amigos' }
+  ],
+  vestimenta: {
+    tipo: 'Formal / Gala',
+    nota: 'Evitar tonos azul marino reservados para el graduado'
+  },
+  agradecimientos: [
+    { rol: 'Mis Padres', nombres: 'Roberto Rojas & Elena Vargas' },
+    { rol: 'Padrinos de Promoción', nombres: 'Carlos Mendoza & Sofía Paz' }
+  ],
+  galeria: [
+    '/assets/grad-1.webp',
+    '/assets/grad-2.webp',
+    '/assets/grad-3.webp',
+    '/assets/grad-4.webp'
+  ],
+  regalos: [
+    { banco: 'Banco Unión', cuenta: '100000123456', titular: 'Camila Rojas' }
+  ],
+  contacto: {
+    whatsapp: '59170000000'
+  }
+}
+
+
+
+export const datosPablito = {
+  id: 'pablito',
+  esDemo: false, 
+  modelo: 'plimplim',
+  plan: 'magico',
+  tipo: 'infatil',
+  nombre: "Pablito",
+  fecha: "2026-04-25T15:30:00",
+  
+  edad: "1",
+
+  fotoPortada: "/assets/infantil/pablo/pablito.webp",
+  fotoLocal: "/assets/infantil/pablo/local.webp",
+  videoYoutube: '',
+  
+    padres: {
+    padre: "Jorge Meza",
+    madre: "Ximena Callejas"
+  },
+  padrinos: {
+    nombres: ""
+  },
+
+  ubicacion: {
+    nombreLugar: "SEDE SOCIAL - Distrito 2",
+    direccion: "Av. Sucre, Z. Villa Bolivar E",
+    referencia: "De la Av. 6 de Marzo entrar a mano derecha una cuadra antes de llegar al Surtidor 'Candelaria', y avanzar cuatro cuadras.",
+    linkGps: "https://maps.app.goo.gl/8ZSj2m2zb7QJz5wK6"
+  },
+
+  linkCalendario: "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Boda+de+Juan+y+Ana&dates=20260214T180000/20260214T230000&location=Parroquia+San+Miguel&details=¡Los+esperamos+para+celebrar!",
+
+  galeria: [
+    { url: "/assets/infantil/pablo/pablito1.webp", descripcion: '❤️' },
+    { url: "/assets/infantil/pablo/pablito2.webp",  descripcion: '❤️' },
+    { url: "/assets/infantil/pablo/pablito.webp",  descripcion: '❤️' },
+    { url: "/assets/infantil/pablo/pablito3.webp",  descripcion: '❤️' },
+    { url: "/assets/infantil/pablo/pablito4.webp", descripcion: '❤️' },
+    { url: "/assets/infantil/pablo/pablito5.webp",  descripcion: '❤️' },
+    { url: "/assets/infantil/pablo/pablito6.webp",  descripcion: '❤️' },
+    { url: "/assets/infantil/pablo/pablito7.webp",  descripcion: '❤️' },
+    { url: "/assets/infantil/pablo/pablito8.webp",  descripcion: '❤️' },
+    { url: "/assets/infantil/pablo/pablito9.webp",  descripcion: '❤️' },
+    { url: "/assets/infantil/pablo/pablito10.webp",  descripcion: '❤️' },
+    { url: "/assets/infantil/pablo/pablito11.webp",  descripcion: '❤️' },
+  ],
+
+  
+
+  regalos: [
+    {
+      tag: 'Papá',
+      banco: "Yape",
+      titular: "Jorge Meza",
+      cuenta: "70157745",
+      qrImagen: '/assets/infantil/pablo/qrpapa.webp'
+    }
+  ],
+
+  contacto: {
+    whatsapp: "59161201051", // Número para el botón de confirmar
+    mensajeDefault: "¡Hola! Quiero confirmar mi asistencia al cumple de Pablito 🦁"
+  },
+
+  musica: "/songs/abejita-chiquitita.mp3"
+}
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
 // DEMO 1: Juan y Ana (Boda Clásica)
 export const bodaJuan = {
   id: 'juan-y-ana',
@@ -809,4 +930,51 @@ export const datosKaren = {
   },
 
   musica: "/songs/golden-huntrix.mp3"
+}
+
+export const demoGraduacion = {
+  id: 'demo-graduacion',
+  modelo: 'grad-elegante',
+  plan: 'premium', // 'esencial' | 'gold' | 'premium'
+  esDemo: true,
+  nombre: 'Camila Rojas', // Usado por Invitacion.vue
+  titulo: 'Licenciatura en Ingeniería Comercial',
+  institucion: 'Universidad Mayor de San Andrés',
+  promocion: 'Promoción 2026',
+  fecha: '2026-12-18T19:00:00',
+  frase: 'El futuro pertenece a quienes creen en la belleza de sus sueños.',
+  fotoPortada: '/assets/graduacion-portada.webp',
+  fotoSegunda: '/assets/graduacion-toga.webp',
+  musica: '/assets/musica-graduacion.mp3',
+  linkCalendario: 'https://calendar.google.com/...',
+  ubicacion: {
+    nombreLugar: 'Salón de Eventos El Dorado',
+    direccion: 'Av. Arce #2450, La Paz',
+    linkGps: 'https://maps.google.com/...'
+  },
+  agenda: [
+    { hora: '19:00', titulo: 'Acto de Colación', descripcion: 'Entrega de diplomas y birrete' },
+    { hora: '21:00', titulo: 'Brindis de Honor', descripcion: 'Palabras de agradecimiento' },
+    { hora: '22:00', titulo: 'Cena y Fiesta', descripcion: 'Celebración junto a familia y amigos' }
+  ],
+  vestimenta: {
+    tipo: 'Formal / Gala',
+    nota: 'Evitar tonos azul marino reservados para el graduado'
+  },
+  agradecimientos: [
+    { rol: 'Mis Padres', nombres: 'Roberto Rojas & Elena Vargas' },
+    { rol: 'Padrinos de Promoción', nombres: 'Carlos Mendoza & Sofía Paz' }
+  ],
+  galeria: [
+    '/assets/grad-1.webp',
+    '/assets/grad-2.webp',
+    '/assets/grad-3.webp',
+    '/assets/grad-4.webp'
+  ],
+  regalos: [
+    { banco: 'Banco Unión', cuenta: '100000123456', titular: 'Camila Rojas' }
+  ],
+  contacto: {
+    whatsapp: '59170000000'
+  }
 }
